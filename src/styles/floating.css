@@ -1,0 +1,124 @@
+.floating-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+    z-index: 9999;
+}
+
+.floating-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.floating-item {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 8px 16px 8px 8px;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.floating-item:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.floating-hotline {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+}
+
+.floating-hotline img {
+    filter: drop-shadow(50px 0 0 #d71920);
+    transform: translateX(-50px);
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.floating-item__icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.floating-item__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.floating-item__text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+}
+
+.floating-item__title {
+    color: #000000;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.floating-item__subtitle {
+    color: #888888;
+    font-family: var(--font-body);
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.scroll-top {
+    width: 44px;
+    height: 44px;
+    background-color: #000000;
+    border: 2px solid #cc0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #cc0000;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+    padding: 0;
+}
+
+.scroll-top:hover {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+.scroll-top svg {
+    width: 22px;
+    height: 22px;
+}
+
+@media (max-width: 768px) {
+    .floating-widget {
+        bottom: 20px;
+        right: 15px;
+        transform: scale(0.9);
+        transform-origin: bottom right;
+    }
+}

@@ -1,0 +1,235 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--color-primary);
+}
+
+.header__inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Logo */
+.header__logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    height: 100%;
+    padding: 10px 0;
+}
+
+.header__logo img {
+    height: 20px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+/* Center */
+.header__center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    max-width: 480px;
+}
+
+.header__category {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    white-space: nowrap;
+    height: 38px;
+    transition: background 0.2s;
+}
+
+.header__category:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.header__search {
+    display: flex;
+    flex: 1;
+    height: 38px;
+}
+
+.header__search input {
+    flex: 1;
+    border: none;
+    padding: 0 14px;
+    font-size: 14px;
+    background: #fff;
+    color: #333;
+    outline: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.header__search input::placeholder {
+    color: #aaa;
+}
+
+.header__search-btn {
+    background: #fff;
+    border: none;
+    padding: 0 14px;
+    cursor: pointer;
+    color: #666;
+    border-radius: 0 4px 4px 0;
+    display: flex;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.header__search-btn:hover {
+    background: #f0f0f0;
+}
+
+/* Right */
+.header__right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* Hotline */
+.header__hotline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.header__right-icon {
+    opacity: 0.9;
+    filter: brightness(0) invert(1);
+    width: 25px;
+}
+
+.header__hotline-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.header__hotline-text span {
+    font-size: 10px;
+    opacity: 0.8;
+}
+
+.header__hotline-text strong {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Nav items */
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.header__nav-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.header__nav-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.header__nav-item span {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* Cart */
+.header__cart {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+}
+
+/* Hamburger*/
+.header__hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    padding: 4px;
+}
+
+/* Mobile menu */
+.header__mobile-menu {
+    display: none;
+    flex-direction: column;
+    background: #c42820;
+    padding: 8px 20px;
+}
+
+.header__mobile-menu.open {
+    display: flex;
+}
+
+.header__mobile-menu a {
+    color: #fff;
+    font-size: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+    .header__hotline-text span {
+        display: none;
+    }
+    .header__nav-item span {
+        display: none;
+    }
+    .header__nav-item {
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__center {
+        display: none;
+    }
+    .header__hotline {
+        display: none;
+    }
+    .header__nav {
+        display: none;
+    }
+    .header__cart {
+        display: none;
+    }
+    .header__hamburger {
+        display: flex;
+    }
+}
